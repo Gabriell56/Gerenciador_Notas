@@ -1,0 +1,14 @@
+[
+ {
+  "id": 1,
+  "titulo": "Nota1",
+  "mensagem": "Mensagem da nota1 que é muito importante",
+  "data": "19/08/2025"
+ },
+ {
+  "id": 2,
+  "titulo": "Nota2",
+  "mensagem": "aaaaaa",
+  "data": "19/08/2025"
+ }
+]
